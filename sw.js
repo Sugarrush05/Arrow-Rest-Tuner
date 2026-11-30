@@ -1,13 +1,13 @@
 // Arrow Rest Tuner service worker: caches the app so it opens offline.
 // When you change any file, increase VERSION so phones fetch the new copy.
-const VERSION = 'v1';
+const VERSION = 'v2';
 const CACHE = 'arrow-rest-tuner-' + VERSION;
 const FILES = [
   './', './index.html', './manifest.webmanifest',
-  './icons/icon.svg', './icons/icon-192.png', './icons/icon-512.png',
-  './icons/icon-maskable-512.png', './icons/apple-touch-icon.png',
-  './fonts/Inter-Regular.woff', './fonts/Inter-Medium.woff', './fonts/Inter-SemiBold.woff',
-  './fonts/Inter-Bold.woff', './fonts/InterDisplay-SemiBold.woff', './fonts/InterDisplay-Bold.woff'
+  './icon.svg', './icon-192.png', './icon-512.png',
+  './icon-maskable-512.png', './apple-touch-icon.png',
+  './Inter-Regular.woff', './Inter-Medium.woff', './Inter-SemiBold.woff',
+  './Inter-Bold.woff', './InterDisplay-SemiBold.woff', './InterDisplay-Bold.woff'
 ];
 
 self.addEventListener('install', (e) => {
