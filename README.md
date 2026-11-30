@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35613807/README.md)
 # Arrow Rest Tuner (installable web app)
 
 Everything is in this folder. There is nothing to build and no external requests: the fonts are included, so it works offline after the first visit.
